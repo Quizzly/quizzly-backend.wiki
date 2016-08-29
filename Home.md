@@ -16,13 +16,37 @@ These are all `POST` requests
 
 `/:model/find` find array of objects
 
-`/:model/find/:id` find specific object (`findOne()`)
+`/:model/find/:id` find specific object (same as `findOne()` object in backend)
 
-`/:model/create` (needs JSON object in body) create a single object
+`/:model/create` create a single object (needs JSON object in body)
 
-`/:model/update/:id` (needs JSON object in body) update specific object
+`/:model/update/:id` update specific object (needs JSON object in body)
 
 `/:model/destroy/:id` destroy specific object
+
+**All of these calls use the jQuery networking libraries**
+
+```[javascript]
+var professor = {
+  email: 'miller@usc.edu',
+  firstName: 'Jeffrey',
+  lastName: 'Miller',
+  etc...
+};
+
+$.post('http://localhost:1337/professor/create', professor)
+.then((newProfessor) => {
+  console.log("A new professor!", newProfessor);
+});
+```
+
+However, there is an API wrapper located at `/src/modules/Api.js` that allows us to write this more cleanly
+```
+Api.db.create('professor', professor)
+.then((newProfessor) => {
+  console.log("A new professor!", newProfessor);
+});
+```
 
 ## Technologies Used
 

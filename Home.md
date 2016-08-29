@@ -12,7 +12,7 @@
 
 ## Technologies Used
 
-[SailsJS (Ruby on Rails but the JS version)](http://sailsjs.org/)
+[SailsJS (JS version of Ruby on Rails)](http://sailsjs.org/)
 
 [Bluebird Promise Library](http://bluebirdjs.com/docs/getting-started.html)
 

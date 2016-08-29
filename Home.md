@@ -10,6 +10,16 @@
 
 `localhost:4000`
 
+## Example Routes
+
+These are all `**POST**` requests
+
+`/:model/find`
+
+`/:model/find/:id`
+
+`/:model/find/:id`
+
 ## Technologies Used
 
 [SailsJS (JS version of Ruby on Rails)](http://sailsjs.org/)
@@ -20,6 +30,12 @@
 
 ## SailsJS Docs
 
-[SailsJS Anatomy](http://sailsjs.org/documentation/anatomy/my-app)
+[SailsJS: Anatomy](http://sailsjs.org/documentation/anatomy/my-app)
 
-[SailsJS Associations](http://sailsjs.org/documentation/concepts/models-and-orm/associations)
+[SailsJS: Associations](http://sailsjs.org/documentation/concepts/models-and-orm/associations)
+
+[SailsJS: Model Attributes](http://sailsjs.org/documentation/concepts/models-and-orm/attributes)
+
+[SailsJS: More Info on Models](http://sailsjs.org/documentation/concepts/models-and-orm/models)
+
+[SailsJS: Creating Routes](http://sailsjs.org/documentation/concepts/controllers/routing-to-controllers)

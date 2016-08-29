@@ -17,3 +17,7 @@
 [Bluebird Promise Library](http://bluebirdjs.com/docs/getting-started.html)
 
 [Postman](https://www.getpostman.com/)
+
+## SailsJS Docs
+
+[SailsJS Anatomy](http://sailsjs.org/documentation/anatomy/my-app)

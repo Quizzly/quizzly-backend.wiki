@@ -26,7 +26,7 @@ These are all `POST` requests
 
 **All of these calls use the jQuery networking libraries**
 
-```[javascript]
+```javascript
 var professor = {
   email: 'miller@usc.edu',
   firstName: 'Jeffrey',
@@ -41,7 +41,7 @@ $.post('http://localhost:1337/professor/create', professor)
 ```
 
 However, there is an API wrapper located at `/src/modules/Api.js` that allows us to write this more cleanly
-```
+```javascript
 Api.db.create('professor', professor)
 .then((newProfessor) => {
   console.log("A new professor!", newProfessor);

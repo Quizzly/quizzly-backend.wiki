@@ -21,3 +21,5 @@
 ## SailsJS Docs
 
 [SailsJS Anatomy](http://sailsjs.org/documentation/anatomy/my-app)
+
+[SailsJS Associations](http://sailsjs.org/documentation/concepts/models-and-orm/associations)

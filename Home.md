@@ -12,13 +12,17 @@
 
 ## Example Routes
 
-These are all `**POST**` requests
+These are all `POST` requests
 
-`/:model/find`
+`/:model/find` find array of objects
 
-`/:model/find/:id`
+`/:model/find/:id` find specific object (`findOne()`)
 
-`/:model/find/:id`
+`/:model/create` (needs JSON object in body) create a single object
+
+`/:model/update/:id` (needs JSON object in body) update specific object
+
+`/:model/destroy/:id` destroy specific object
 
 ## Technologies Used
 

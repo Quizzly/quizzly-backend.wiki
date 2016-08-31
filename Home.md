@@ -87,7 +87,7 @@ Quizzly uses MongoDB
 
 `$ sudo mkdir /var/backups/mongobackups`
 
-`$ sudo mongodump --db newdb --out /var/backups/mongobackups/\`date +"%m-%d-%y"\``
+$ sudo mongodump --db newdb --out /var/backups/mongobackups/`date +"%m-%d-%y"`
 
 ## Technologies Used
 

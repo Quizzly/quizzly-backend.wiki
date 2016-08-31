@@ -74,7 +74,7 @@ Quizzly uses MongoDB
 
 `config/connections.js`
 
-```
+```javascript
 module.exports.connections = {
   someMongodbServer: {
     adapter: 'sails-mongo',
@@ -89,7 +89,7 @@ module.exports.connections = {
 
 `config/models.js`
 
-```
+```javascript
 module.exports.models = {
   connection: 'someMongodbServer',
   migrate: 'alter'

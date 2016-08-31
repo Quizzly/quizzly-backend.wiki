@@ -64,9 +64,37 @@ Quizzly uses MongoDB
 
 `$ mkdir mongo/db1`
 
-`$ mongod --dbpath mongo/db1` while in the corner_backend directory
+`$ mongod --dbpath mongo/db1` while in the `quizzly-backend` directory
 
 **open a new terminal tab and go to corner_backend**
+
+`$ npm i sails-mongo`
+
+**add these files**
+
+`config/connections.js`
+
+```
+module.exports.connections = {
+  someMongodbServer: {
+    adapter: 'sails-mongo',
+    host: 'localhost',
+    port: 27017,
+    // user: 'username',
+    // password: 'password',
+    // database: 'your_mongo_db_name_here'
+  },
+};
+```
+
+`config/models.js`
+
+```
+module.exports.models = {
+  connection: 'someMongodbServer',
+  migrate: 'alter'
+};
+```
 
 `$ sails lift`
 
@@ -83,7 +111,7 @@ Quizzly uses MongoDB
 `> db["3test"].find().pretty()` finds all users in the db
 
 --------------------------------------
-// migrate db to make a backup
+**migrate db to make a backup**
 
 `$ sudo mkdir /var/backups/mongobackups`
 

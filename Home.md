@@ -62,9 +62,9 @@ Quizzly uses MongoDB
 
 `$ mkdir mongo`
 
-`$ mkdir mongo/`
+`$ mkdir mongo/db1`
 
-`$ mongod --dbpath mongo/db1` // while in the corner_backend directory
+`$ mongod --dbpath mongo/db1` while in the corner_backend directory
 
 **open a new terminal tab and go to corner_backend**
 
@@ -72,22 +72,22 @@ Quizzly uses MongoDB
 
 **open a new terminal tab and go to corner_backend**
 
-`$ mongo` // you are now in the mongo terminal
+`$ mongo` you are now in the mongo terminal
 
-`> db` // shows current database
+`> db` shows current database
 
-`> use sails` // uses the sails db
+`> use sails` uses the sails db
 
-`> show tables` // shows the sails tables
+`> show tables` shows the sails tables
 
-`> db["3test"].find().pretty()` // finds all users in the db
+`> db["3test"].find().pretty()` finds all users in the db
 
 --------------------------------------
 // migrate db to make a backup
 
 `$ sudo mkdir /var/backups/mongobackups`
 
-$ sudo mongodump --db newdb --out /var/backups/mongobackups/`date +"%m-%d-%y"`
+``$ sudo mongodump --db newdb --out /var/backups/mongobackups/`date +"%m-%d-%y"```
 
 ## Technologies Used
 
